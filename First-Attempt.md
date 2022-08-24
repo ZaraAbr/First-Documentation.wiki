@@ -16,5 +16,18 @@ Blaaaablabla
 
 ![This is a logo](https://github.com/ZaraAbr/First-Documentation/blob/main/logo.png)
 
+
 [abrahamyan.zaruhi@gmail.com](mailto:abrahamyan.zaruhi@gmail.com)
 
+**_The Text_** 
+1. One
+2. Two
+3. Three
+
+* One
+* Two
+* Three 
+
+# Table of Contents
+1. [My Topic Title](#Title-of-the-document)
+2. [Subtitle](#Sub-Title)

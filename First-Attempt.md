@@ -12,3 +12,5 @@ Blaaaablabla
 |som |   bubl | free | donuts | for | Zara |
 
 **Now, that we're over this**
+
+![This is a logo](https://github.com/ZaraAbr/First-Documentation/blob/main/logo.png)
